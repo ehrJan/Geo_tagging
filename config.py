@@ -11,7 +11,7 @@ from pathlib import Path
 BASE_DATA_PATH = Path.home()
 PANEL_DATA_FILE = BASE_DATA_PATH / "Data/100k_sample_data_set.csv"
 GLOBAL_DATA_FILE = BASE_DATA_PATH / "100k_sample_data_set.csv"
-ENS_DATA_FILE = BASE_DATA_PATH / "Control_variable_Data/Data/Unique_ENS_names_address_cleaned.csv"
+ENS_DATA_FILE = BASE_DATA_PATH / "Data/Unique_ENS_names_address.csv"
 
 # Output directories
 OUTPUT_PATH = BASE_DATA_PATH / "results/Panel"
